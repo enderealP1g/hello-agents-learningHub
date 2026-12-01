@@ -22,21 +22,6 @@
 | 离线冒烟测试（`--dry-run`） | 扫描识别 8 个阶段目录与 9 条 Git 提交，正常组装 `ContextBuilder` `[State]`/`[Evidence]` 区段并完成 `NoteTool` 写入，输出 1334 字校验报告。 |
 | 完整三智能体实测 | 串联调用 `AnalyzerAgent`、`ReviewerAgent`（Reflection）与 `PlannerAgent`，自动创建 `NoteTool` 复盘结论笔记，导出 8221 字结构化报告至 [sample_review_report.md](./enderealP1g-StudyReviewAgent/sample_review_report.md)。 |
 
-## 向官方仓库提交 PR 指南
+## 共创 PR
 
-`enderealP1g-StudyReviewAgent/` 已按 `datawhalechina/hello-agents` 的 `Co-creation-projects` 目录规范整理，如需向官方提 PR：
-
-```bash
-# 1. Fork https://github.com/datawhalechina/hello-agents 后克隆你的 Fork
-git clone https://github.com/enderealP1g/hello-agents.git
-cd hello-agents
-git checkout -b feat/enderealP1g-StudyReviewAgent
-
-# 2. 复制毕业设计目录到 Co-creation-projects/
-cp -r /path/to/hello-agents-learningHub/Task07-毕业设计/enderealP1g-StudyReviewAgent Co-creation-projects/
-
-# 3. 提交并推送，在 GitHub 发起 Pull Request
-git add Co-creation-projects/enderealP1g-StudyReviewAgent
-git commit -m "feat: add enderealP1g-StudyReviewAgent graduation project"
-git push origin feat/enderealP1g-StudyReviewAgent
-```
+已提交至官方仓库共创目录：`Co-creation-projects/enderealP1g-StudyReviewAgent`（[datawhalechina/hello-agents#1071](https://github.com/datawhalechina/hello-agents/pull/1071)）。
